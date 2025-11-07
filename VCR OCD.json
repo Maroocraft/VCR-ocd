@@ -1,0 +1,11 @@
+{
+  "name": "VCR OSD Mono",
+  "fontFamily": "VCR OSD Mono",
+  "fontUrl": "https://dl.dafont.com/dl/?f=vcr_osd_mono",
+  "type": "truetype",
+  "author": "Riciery Leal",
+  "license": "Free for personal use",
+  "source": "https://www.dafont.com/vcr-osd-mono.font",
+  "description": "A retro-styled pixel font resembling the classic VHS on-screen display.",
+  "tags": ["retro", "pixel", "display", "monospace"]
+}
